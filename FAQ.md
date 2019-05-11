@@ -6,9 +6,9 @@
 
 ***
 
-**Q**: 
+**Q**: Can DPS compromise my discord account?
 
-**A**: 
+**A**: DPS was created to work within the limits of Discord's own [API/Game SDK](https://discordapp.com/developers/docs/game-sdk/sdk-starter-guide) limits.
 
 ***
 WIP
